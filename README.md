@@ -1,6 +1,6 @@
 # بيت الفول — موقع مطعم فول وطعمية بمنيو إلكتروني (تجريبي)
 
-A website with an e-menu for a **fictional** Egyptian ful and ta'amia restaurant, in Arabic (RTL), built from a public Nafezly brief. **Demo only. Not client work.**
+A website with an e-menu for a **fictional** Egyptian ful and ta'amia restaurant, in Arabic (RTL), built as a demo project. **Demo only. Not client work.**
 
 Live demo: https://beit-elful-site.pages.dev/
 
