@@ -67,6 +67,6 @@ window.CAFE_DATA = {
     facebook: "https://facebook.com/beit.elful.demo",
     instagram: "https://instagram.com/beit.elful.demo"
   },
-  footerDemoAr: "هذا نموذج تجريبي مبني على مشروع منشور على منصة نفذلي، وليس عملًا لعميل.",
-  footerDemoEn: "Demo built from a public Nafezly brief, not client work."
+  footerDemoAr: "هذا مشروع تجريبي، وليس عملًا لعميل.",
+  footerDemoEn: "Demo project, not client work."
 };
