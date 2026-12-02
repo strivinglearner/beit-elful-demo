@@ -42,7 +42,7 @@ document.addEventListener("click",function(e){var t=e.target;
 function set(sel,v){var e=$(sel);if(e)e.textContent=v}
 set("[data-about-title]",D.about.title);set("[data-about-story]",D.about.story);
 var vs=$("[data-values]");if(vs)vs.innerHTML=D.about.values.map(function(v){return '<div class="val"><h3>'+v[0]+'</h3><p>'+v[1]+'</p></div>'}).join("");
-var rv=$("[data-reviews]");if(rv)rv.innerHTML=D.reviews.map(function(r){return '<div class="rb"><div class="m">'+r[0]+'</div><small>'+r[1]+</small></div>'}).join("");
+var rv=$("[data-reviews]");if(rv)rv.innerHTML=D.reviews.map(function(r){return '<div class="rb"><div class="m">'+r[0]+'</div><small>'+r[1]+'</small></div>'}).join("");
 $all("[data-hours]").forEach(function(hs){hs.innerHTML=D.hours.map(function(x){return '<div class="hr"><span>'+x[0]+'</span><b>'+x[1]+'</b></div>'}).join("")+'<div class="hr"><span>أقل طلب للتوصيل</span><b>'+D.minOrder+' ج.م</b></div><div class="hr"><span>الدفع</span><b>كاش عند الاستلام</b></div>'});
 $all("[data-zone]").forEach(function(z){z.innerHTML='<svg viewBox="0 0 200 100" preserveAspectRatio="none"><g stroke="#b79d74" fill="none" stroke-width=".6"><path d="M0 30H200M0 65H200M40 0V100M110 0V100M160 0V100"/><circle cx="110" cy="48" r="38" stroke-dasharray="3 2" stroke="#c89b3c" stroke-width="1"/></g></svg><div class="in"><b class="disp" style="font-size:22px;color:#4e3421">منطقة التوصيل</b><br>داخل '+D.zoneKm+' كم من المطعم<br>العنوان: '+D.address+'<br>توصيل مجاني للطلبات فوق '+D.freeDeliveryOver+' ج.م</div>'});
 var c=$("[data-contact]");if(c)c.innerHTML='<div class="hr"><span>الهاتف</span><b dir="ltr">'+D.phone+'</b></div><div class="hr"><span>واتساب</span><b>اطلب في أي وقت</b></div><div class="hr"><span>العنوان</span><b>'+D.address+'</b></div>';
