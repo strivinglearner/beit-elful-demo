@@ -10,21 +10,21 @@ No build step, no framework. Open `index.html` in any browser, or serve the fold
 
 ## What's inside
 
-- `index.html`: home with hero, most-ordered items, story teaser and opening hours
-- `menu.html`: e-menu for ful, ta'amia, sandwiches, meals and drinks, with a section filter; every item has drawn art and a WhatsApp order link
-- `about.html`: the restaurant's story
-- `contact.html`: dummy address, phone, hours, WhatsApp and a map card
-- `styles.css`: warm palette, RTL layout, responsive (checked at desktop width and 390px mobile)
-- `data.js`: all copy, menu items and prices in one place (EGP)
-- `script.js`: renders the menu and filters, injects the shared header and footer
+- `index.html`: home with hero, most-ordered items, a live WhatsApp message preview, offers and sample reviews
+- `menu.html`: 17 items with a section filter, quantity steppers and photos
+- `about.html`: the restaurant's story and values
+- `contact.html`: dummy address, hours, delivery zone card and WhatsApp button
+- `styles.css`: warm palette, RTL layout, Reem Kufi headings with Cairo body, responsive (desktop and 390px mobile)
+- `data.js`: all copy, menu items and prices in one place (EGP) and the WhatsApp number
+- `script.js`: renders the pages, keeps the order tray in localStorage and builds one prefilled WhatsApp message
 
 ## What's mocked
 
 - Food only: no shisha, no alcohol, no pork, no music section anywhere.
-- Item art is drawn inline SVG (bowls, ta'amia, sandwiches). No photos, no people.
-- Order buttons point to the placeholder `wa.me/000000000000`.
-- Contact details are dummy values.
-- The map is a styled card with a placeholder link, no embedded third-party iframe.
+- Photos are AI-generated food images. No people.
+- All prices, the address, phone, hours and the delivery rules are placeholders.
+- The order button points to the placeholder `wa.me/000000000000` (set in `data.js`).
+- Reviews are marked "sample".
 - No accounts, no analytics, no tracking, no real checkout.
 
 ## Hosting
