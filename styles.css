@@ -39,7 +39,7 @@ section{padding:54px 0}h1,h2{color:var(--brown)}h2{font-family:"Reem Kufi";font-
 .values{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.val{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px}.val h3{margin:0 0 6px;color:var(--brown)}
 .story{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}.story img{width:100%;border-radius:18px;display:block}
 .site-footer{background:#33241a;color:#e8dcc8;padding:28px 0 100px;text-align:center}.site-footer .brand{color:#fff}
-.fab{position:fixed;left:22px;bottom:84px;width:58px;height:58px;border-radius:50%;background:var(--green);display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(0,0,0,.3);z-index:8}
+.fab{position:fixed;left:22px;bottom:22px;width:58px;height:58px;border-radius:50%;background:var(--green);display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(0,0,0,.3);z-index:8}
 .tray{position:fixed;bottom:0;left:0;right:0;z-index:9;background:var(--brown);color:#fff;padding:10px 0;box-shadow:0 -4px 16px rgba(0,0,0,.25)}
 .tray .wrap{display:flex;align-items:center;gap:16px;justify-content:space-between}.tray .t{font-weight:700}.tray .clr{background:none;border:0;color:#eadfc8;text-decoration:underline;cursor:pointer;font-family:inherit}
 @media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}.values{grid-template-columns:1fr 1fr}}
@@ -47,4 +47,8 @@ section{padding:54px 0}h1,h2{color:var(--brown)}h2{font-family:"Reem Kufi";font-
 .hero{min-height:520px;align-items:flex-end;padding-bottom:26px}.hero:after{background:linear-gradient(0deg,rgba(35,20,10,.96) 0%,rgba(35,20,10,.72) 62%,rgba(35,20,10,.2))}
 .main-nav{display:none}.header-inner{height:56px}.brand{font-size:24px}.card{flex-direction:row}.im{width:118px;height:auto;min-height:130px}.tag{top:8px;bottom:auto;right:auto;left:8px;font-size:12px;padding:0 10px}
 section{padding:34px 0}h2{font-size:28px}.page-head h1{font-size:34px}.offer .new{font-size:42px}.mnav{display:flex!important}}
-.mnav{display:none;position:fixed;bottom:54px;left:0;right:0;z-index:7;background:var(--cream);border-top:1px solid var(--line);justify-content:space-around;padding:6px 0;font-weight:700;font-size:14px}.mnav a{text-decoration:none}.mnav a.active{color:var(--gold)}
+.mnav{display:none;position:fixed;bottom:0;left:0;right:0;z-index:7;background:var(--cream);border-top:1px solid var(--line);justify-content:space-around;padding:6px 0;font-weight:700;font-size:14px}.mnav a{text-decoration:none}.mnav a.active{color:var(--gold)}
+
+/* sticky bars: the order tray sits above the mobile nav; no empty gap when the tray is hidden */
+body:has(.tray:not([style*="none"])) .fab{bottom:84px}
+@media(max-width:760px){.fab{bottom:56px}.mnav{padding-bottom:calc(6px + env(safe-area-inset-bottom))}.tray{bottom:calc(37px + env(safe-area-inset-bottom))}body:has(.tray:not([style*="none"])) .fab{bottom:190px}.site-footer{padding-bottom:110px}}
